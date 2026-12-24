@@ -133,3 +133,6 @@ dist
 *.exe
 backend/animeapi
 backend/tmp/
+
+# Claude Code local agents/skills (not shared)
+.claude/
